@@ -1,2 +1,9 @@
 *.db
 *.dat
+
+# IDE
+.idea/
+.vscode/
+
+# etc
+.DS_Store
